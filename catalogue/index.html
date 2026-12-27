@@ -7,14 +7,14 @@
 <meta name="description" content="Shengfei Yin, philosophy undergraduate at UC San Diego. Research on agency, self-understanding, and the design of interactive experiences.">
 <style>
 :root {
-  --paper: #fefdfd;
-  --ink: #515160;
-  --text: #40414b;
-  --secondary: #6a6975;
-  --link: #566481;
-  --link-hover: #333e55;
-  --underline: #9aa1b6;
-  --rule: #ded9d8;
+  --paper: #fcfdff;
+  --ink: #242e47;
+  --text: #343946;
+  --secondary: #586279;
+  --link: #405e89;
+  --link-hover: #233e66;
+  --underline: #96a9c3;
+  --rule: #d9dfeb;
   --serif: "Times New Roman", Times, "Liberation Serif", serif;
 }
 * { box-sizing: border-box; }
@@ -53,11 +53,9 @@ section { scroll-margin-block-start: 21px; }
 .profile { font-size: 17px; line-height: 1.56; }
 .portrait {
   display: block;
-  width: 160px;
+  width: 200px;
   height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: 50% 5%;
+  aspect-ratio: 1;
   margin-bottom: 16px;
 }
 .affiliation { margin-top: 9px; font-size: 18px; line-height: 1.42; }
@@ -106,7 +104,7 @@ dl { display: grid; align-items: baseline; gap: 5px 19px; }
   main { display: flex; flex-direction: column; gap: 0; align-items: stretch; padding-block: 25px 43px; }
   .profile, .body { display: contents; }
   .identity { order: 1; display: grid; grid-template-columns: 1fr auto; column-gap: 14px; }
-  .portrait { grid-area: 1 / 2 / 5 / 3; align-self: center; width: 104px; margin: 0; }
+  .portrait { grid-area: 1 / 2 / 5 / 3; align-self: center; width: clamp(104px, 100vw - 282px, 128px); margin: 0; }
   .intro { order: 2; }
   .skills { order: 3; }
   #research { order: 4; }
@@ -196,7 +194,7 @@ dl { display: grid; align-items: baseline; gap: 5px 19px; }
 <main class="measure">
   <div class="profile">
     <section class="identity" aria-labelledby="name">
-      <img class="portrait" src="shengfei-yin.webp?v=1c8bef70" width="600" height="900" alt="Portrait of Shengfei Yin">
+      <img class="portrait" src="shengfei-yin.webp?v=9277b5ad" width="640" height="640" alt="Portrait of Shengfei Yin">
       <h1 id="name">Shengfei Yin</h1>
       <p class="affiliation">Philosophy Undergraduate<span>UC San Diego</span></p>
       <p class="degree">B.A. expected 2030 · GPA 4.0/4.0</p>
