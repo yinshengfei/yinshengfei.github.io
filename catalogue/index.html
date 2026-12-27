@@ -61,8 +61,19 @@ section { scroll-margin-block-start: 21px; }
 .affiliation { margin-top: 9px; font-size: 18px; line-height: 1.42; }
 .affiliation span { display: block; }
 .degree { color: var(--secondary); font-size: 16px; margin-top: 4px; }
-.contact { margin-top: 16px; }
-.contact span { color: var(--secondary); padding-inline: 7px; }
+.contact {
+  margin-top: 13px;
+  display: grid;
+  grid-template-columns: max-content max-content max-content;
+  gap: 3px 12px;
+  align-items: baseline;
+}
+.contact span { color: var(--secondary); }
+.contact span:nth-of-type(2) { display: none; }
+@media (min-width: 540px) and (max-width: 860px) {
+  .contact { display: flex; gap: 0 9px; }
+  .contact span:nth-of-type(2) { display: inline; }
+}
 .profile h2 { font-size: 23px; margin-bottom: 9px; }
 .skills { margin: 24px 0 27px; border-top: 1px solid var(--rule); padding-top: 21px; }
 .skills h3 { font-weight: 700; font-size: 17px; color: var(--ink); margin: 15px 0 4px; }
@@ -198,7 +209,7 @@ dl { display: grid; align-items: baseline; gap: 5px 19px; }
       <h1 id="name">Shengfei Yin</h1>
       <p class="affiliation">Philosophy Undergraduate<span>UC San Diego</span></p>
       <p class="degree">B.A. expected 2030 · GPA 4.0/4.0</p>
-      <p class="contact"><a href="mailto:s8yin@ucsd.edu" title="s8yin@ucsd.edu">Email</a><span aria-hidden="true"> · </span><a href="https://github.com/yinshengfei">GitHub</a></p>
+      <p class="contact"><a href="mailto:s8yin@ucsd.edu" title="s8yin@ucsd.edu">Email</a><span aria-hidden="true"> · </span><a href="https://www.linkedin.com/in/yinshengfei/">LinkedIn</a><span aria-hidden="true"> · </span><a href="https://github.com/yinshengfei">GitHub</a><span aria-hidden="true"> · </span><a href="https://ucsd.joinhandshake.com/profiles/yinshengfei">Handshake</a></p>
     </section>
     <section class="skills" aria-labelledby="methods">
       <h2 id="methods">Methods &amp; Skills</h2>
